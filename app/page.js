@@ -5,6 +5,9 @@ import InstagramFeed from '@/components/organisms/InstagramFeed/InstagramFeed';
 import UpcomingShows from '@/components/organisms/UpcomingShows/UpcomingShows';
 import { getInventory, getUpcomingShows } from '@/lib/data';
 import { sortItems } from '@/lib/inventory-filters';
+import { shareImage } from '@/lib/share-image';
+
+export const metadata = { ...shareImage };
 
 export default async function HomePage() {
   const [{ items, updatedAt }, shows] = await Promise.all([getInventory(), getUpcomingShows(3)]);

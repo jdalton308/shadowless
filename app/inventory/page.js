@@ -4,8 +4,9 @@ import InventoryBrowser from '@/components/organisms/InventoryBrowser/InventoryB
 import { common, inventory, meta } from '@/content/copy';
 import { getInventory, getUpcomingShows } from '@/lib/data';
 import { formatShort } from '@/lib/dates';
+import { shareImage } from '@/lib/share-image';
 
-export const metadata = { title: meta.inventoryTitle, description: inventory.body };
+export const metadata = { title: meta.inventoryTitle, description: inventory.body, ...shareImage };
 
 export default async function InventoryPage() {
   const [{ items, updatedAt }, [nextShow]] = await Promise.all([getInventory(), getUpcomingShows(1)]);
