@@ -88,7 +88,7 @@ export const home = {
     eyebrow: `Pre-2003 · ${site.region}`,
     titleLines: ['All Vintage Pokémon.'],
     body:
-      'Graded Pokémon cards and sealed packs from 1996 to 2003, English and Japanese. Browse our inventory here and contact us with any questions, or come find us in person at card shows across Southern California (Or sometimes the US).',
+      'Shadowless Card Co. is a vintage Pokémon card dealer based in Southern California. We don\'t have a physical storefront, but travel to card shows around the country to sell and buy cards from 1996 to 2003, English and Japanese. Browse our inventory here and contact us if you see anything you like!',
   },
   shows: {
     eyebrow: 'Shows',
@@ -117,9 +117,9 @@ export const home = {
 };
 
 export const inventory = {
-  eyebrow: 'Inventory',
-  title: 'In the case today',
-  body: 'Graded slabs and sealed vintage product. Everything listed here is in stock as of yesterday, though they move quickly so don\'t hesitate to contact us if you\'re interested in something specific. Or come find us at a show to see a card in person.',
+  eyebrow: 'In the case today',
+  title: 'Inventory',
+  body: 'Graded slabs and sealed vintage product. Everything listed here is in stock as of yesterday, though they move quickly so don\'t hesitate if you see something.',
   showing: (shown, total) => `Showing ${shown} of ${total}`,
   allShown: (n) => `All ${n} cards shown`,
   filtersTitle: 'Filters',
@@ -210,9 +210,9 @@ export const shows = {
 };
 
 export const howToBuy = {
-  eyebrow: 'How to buy',
+  eyebrow: 'Safe and Insured',
   title: 'Buying from us',
-  body: 'Every card is vintage Pokémon from before 2003, and every item is guaranteed authentic. Here’s how an order works, from your first message to the card arriving at your door.',
+  body: 'While not a typical storefront, we are a legitimate business and offer a safe and insured buying experience. Here’s how an order works, from your first message to the card arriving at your door.',
   sections: [
     {
       id: 'purchasing',
@@ -222,9 +222,9 @@ export const howToBuy = {
         { label: 'Share your details', detail: 'Name · Address · Phone · Email' },
       ],
       notes: [
-        'Found a card you want? Either send a message us on Instagram or an email to joe@shadowlesscards.com, with the card name and number, and we can go from there.',
-        'To place an order we’ll need your full name, shipping address, phone number and email.',
-        'If purchasing a high-value card, we may need to verify your identity before shipping, and might want to discuss meeting in person to complete the transaction.',
+        'Found a card you want? Either send a message us on Instagram or an email to joe@shadowlesscards.com, with the card name and number. We will get back to you as soon as possible, confirming the card availability and pricing.',
+        'To place an order we will need your full name, shipping address, phone number and email.',
+        'Note: If purchasing a high-value card, we may need to verify your identity before shipping, and might want to discuss meeting in person to complete the transaction.',
       ],
     },
     {
@@ -244,15 +244,15 @@ export const howToBuy = {
       id: 'shipping',
       title: 'Shipping & insurance',
       rows: [
-        { label: 'Free 2-day shipping', detail: 'Orders over $700' },
+        { label: 'Free 2-day shipping', detail: 'Orders over $500' },
         { label: 'Free overnight shipping', detail: 'Orders over $2,000' },
         { label: 'Insurance included', detail: 'Up to $20,000' },
         { label: 'Local pick-up', detail: 'San Diego, CA' },
       ],
       notes: [
-        'We offer free 2-day shipping for orders over $500, and free overnight shipping for orders over $2,000. We also offer local pick-up in San Diego, CA.',
+        'We offer free 2-day shipping for orders over $500, and free overnight shipping for orders over $2,000. We also offer local pick-up in Southern California.',
         'Cards valued up to $20k are insured through our 3rd-party insurance provider during their transit, and will require a signature upon delivery. For cards valued over $20k, we can discuss meeting in person to complete the transaction.',
-        'Orders almost always ship with FedEx, but if you’d prefer a different carrier, just ask.',
+        'Orders will always ship with FedEx unless you specify a different carrier.',
       ],
     },
     {
@@ -266,7 +266,7 @@ export const howToBuy = {
   ],
   questions: {
     title: 'Still have questions?',
-    body: 'DM us about anything: inventory, an order, or a card you’re hunting for. Some cards are in stock but not listed, and if we don’t have it we can often point you to someone who does.',
+    body: 'DM us about anything: inventory, an order, or a card you’re hunting for. Some cards are in stock but not listed, and if we don’t have it we can often point you to someone who does or aquire it within a couple weeks.',
   },
 };
 

@@ -14,7 +14,7 @@
 .title {
   font-size: var(--text-hero);
   font-weight: var(--weight-bold);
-  line-height: 0.9;
+  line-height: 1;
   letter-spacing: var(--tracking-display);
   text-transform: uppercase;
 }
