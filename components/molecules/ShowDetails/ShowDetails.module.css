@@ -12,11 +12,6 @@
   color: var(--color-text-muted);
 }
 
-.note {
-  font-size: var(--text-xs);
-  color: var(--color-text-muted);
-}
-
 .secondary {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));

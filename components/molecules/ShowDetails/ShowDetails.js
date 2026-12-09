@@ -17,7 +17,6 @@ export default function ShowDetails({ show, isPast }) {
     <div className={styles.details}>
       {where && <p className={styles.where}>{showPlace(show)}</p>}
       <CostStrip hours={show.hours} entry={show.entry} parking={show.parking} />
-      {show.note && <p className={styles.note}>{show.note}</p>}
       {show.organizer && (
         <Button href={links.organizerInstagram(show.organizer)} block>
           {cta.organizerInstagram(show.organizer)}
