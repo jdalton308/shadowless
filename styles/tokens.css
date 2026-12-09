@@ -96,6 +96,11 @@
   --focus-ring: 2px solid var(--color-accent);
 
   /* ---- Sizing ---- */
+  /* Sticky site header. Its height is set from this token, so anything that
+     sticks or scrolls to an anchor below it can offset by --header-offset. */
+  --header-height: 72px;
+  --header-offset: calc(var(--header-height) + 1px + env(safe-area-inset-top, 0px));
+
   --tap: 44px;
   --tap-lg: 48px;
 
@@ -111,5 +116,6 @@
 @media (min-width: 40rem) {
   :root {
     --gutter: var(--space-6);
+    --header-height: 96px;
   }
 }

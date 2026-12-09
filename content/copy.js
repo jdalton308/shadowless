@@ -32,6 +32,8 @@ export const nav = {
   shows: 'Shows',
   howToBuy: 'How to Buy',
   instagram: 'Instagram',
+  menu: 'Menu',
+  closeMenu: 'Close',
   mainLabel: 'Main',
   footerLabel: 'Footer',
 };

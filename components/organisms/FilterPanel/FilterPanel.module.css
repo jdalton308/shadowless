@@ -165,12 +165,12 @@
   .panel,
   .open {
     position: sticky;
-    top: var(--space-4);
     inset: auto;
+    top: calc(var(--header-offset) + var(--space-4));
     z-index: auto;
     display: flex;
     flex-direction: column;
-    max-height: calc(100vh - var(--space-6));
+    max-height: calc(100vh - var(--header-offset) - var(--space-6));
     border-top: var(--rule);
     padding-top: 0;
   }

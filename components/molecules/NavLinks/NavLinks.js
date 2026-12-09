@@ -11,10 +11,14 @@ const ITEMS = [
   { href: '/how-to-buy', label: nav.howToBuy },
 ];
 
-export default function NavLinks({ label = nav.mainLabel, showInstagram = true, tone = 'bright' }) {
+/**
+ * layout: 'menu' (header: stacked list in the mobile menu, inline from 64rem)
+ *       | 'footer' (two-column grid on phones, inline from 40rem)
+ */
+export default function NavLinks({ label = nav.mainLabel, layout = 'menu' }) {
   const pathname = usePathname();
   return (
-    <nav aria-label={label} className={`${styles.nav} ${styles[tone]}`}>
+    <nav aria-label={label} className={`${styles.nav} ${styles[layout]}`}>
       {ITEMS.map((item) => {
         const active = pathname === item.href || pathname.startsWith(`${item.href}/`);
         return (
@@ -23,11 +27,9 @@ export default function NavLinks({ label = nav.mainLabel, showInstagram = true, 
           </Link>
         );
       })}
-      {showInstagram && (
-        <a className={`${styles.link} ${styles.instagram}`} href={links.instagram} target="_blank" rel="noopener noreferrer">
-          {nav.instagram} →
-        </a>
-      )}
+      <a className={styles.link} href={links.instagram} target="_blank" rel="noopener noreferrer">
+        {nav.instagram} →
+      </a>
     </nav>
   );
 }

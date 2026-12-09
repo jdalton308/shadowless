@@ -111,7 +111,7 @@
 
   .info {
     position: sticky;
-    top: var(--space-4);
+    top: calc(var(--header-offset) + var(--space-4));
   }
 
   .relatedGrid {

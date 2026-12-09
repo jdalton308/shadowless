@@ -13,7 +13,7 @@ export default function SiteFooter() {
             <Logo />
             <p className={styles.tagline}>{site.tagline}</p>
           </div>
-          <NavLinks label={nav.footerLabel} tone="muted" />
+          <NavLinks label={nav.footerLabel} layout="footer" />
         </div>
         <GradientRule />
       </div>
