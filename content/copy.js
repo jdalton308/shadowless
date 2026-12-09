@@ -21,6 +21,7 @@ export const links = {
   instagram: `https://instagram.com/${site.instagramHandle}`,
   instagramDm: `https://ig.me/m/${site.instagramHandle}`,
   email: `mailto:${site.email}`,
+  instagramTagged: `https://www.instagram.com/${site.instagramHandle}/tagged/`,
   organizerInstagram: (handle) => `https://instagram.com/${handle.replace(/^@/, '')}`,
   directions: (query) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`,
 };
@@ -29,6 +30,7 @@ export const nav = {
   home: 'Home',
   inventory: 'Inventory',
   shows: 'Shows',
+  howToBuy: 'How to Buy',
   instagram: 'Instagram',
   mainLabel: 'Main',
   footerLabel: 'Footer',
@@ -46,6 +48,8 @@ export const cta = {
   dmToBuy: 'DM to buy on Instagram',
   email: `Email ${site.email}`,
   emailAboutCard: 'Email about this card',
+  howBuyingWorks: 'How buying works →',
+  seeTaggedPosts: 'See tagged posts on Instagram ↗',
   directions: 'Directions',
   addToCalendar: 'Add to calendar',
   organizerInstagram: (handle) => `@${handle.replace(/^@/, '')} on Instagram ↗`,
@@ -203,10 +207,72 @@ export const shows = {
   calendarDescription: (name) => `Shadowless Card Co. is set up at ${name}.`,
 };
 
+export const howToBuy = {
+  eyebrow: 'How to buy',
+  title: 'Buying from us',
+  body: 'Every card is vintage Pokémon from before 2003, and every item is guaranteed authentic. Here’s how an order works, from your first message to the card arriving at your door.',
+  sections: [
+    {
+      id: 'purchasing',
+      title: 'Purchasing',
+      rows: [
+        { label: 'Send a DM', detail: `@${site.instagramHandle} on Instagram` },
+        { label: 'Share your details', detail: 'Name · Address · Phone · Email' },
+      ],
+      notes: [
+        'Found a card you want? Either send a message us on Instagram or an email to joe@shadowlesscards.com, with the card name and number, and we can go from there.',
+        'To place an order we’ll need your full name, shipping address, phone number and email.',
+        'If purchasing a high-value card, we may need to verify your identity before shipping, and might want to discuss meeting in person to complete the transaction.',
+      ],
+    },
+    {
+      id: 'payment',
+      title: 'Payment',
+      rows: [
+        { label: 'Zelle', detail: 'No fee' },
+        { label: 'Wire transfer', detail: 'No fee' },
+        { label: 'PayPal', detail: '+3% Goods & Services' },
+        { label: 'Cash', detail: 'In person' },
+      ],
+      notes: [
+        'We accept Zelle, wire transfer, PayPal, and cash in person. If paying with PayPal, there will be additional 3% fee to cover the Goods and Services tax.',
+      ],
+    },
+    {
+      id: 'shipping',
+      title: 'Shipping & insurance',
+      rows: [
+        { label: 'Free 2-day shipping', detail: 'Orders over $700' },
+        { label: 'Free overnight shipping', detail: 'Orders over $2,000' },
+        { label: 'Insurance included', detail: 'Up to $20,000' },
+        { label: 'Local pick-up', detail: 'San Diego, CA' },
+      ],
+      notes: [
+        'We offer free 2-day shipping for orders over $500, and free overnight shipping for orders over $2,000. We also offer local pick-up in San Diego, CA.',
+        'Cards valued up to $20k are insured through our 3rd-party insurance provider during their transit, and will require a signature upon delivery. For cards valued over $20k, we can discuss meeting in person to complete the transaction.',
+        'Orders almost always ship with FedEx, but if you’d prefer a different carrier, just ask.',
+      ],
+    },
+    {
+      id: 'references',
+      title: 'References',
+      notes: [
+        'Want to see who’s bought from us? Past customers tag us on Instagram. Browse the tagged posts to see their cards and what they had to say.',
+      ],
+      link: 'references',
+    },
+  ],
+  questions: {
+    title: 'Still have questions?',
+    body: 'DM us about anything: inventory, an order, or a card you’re hunting for. Some cards are in stock but not listed, and if we don’t have it we can often point you to someone who does.',
+  },
+};
+
 export const meta = {
   homeTitle: `${site.name} · Vintage Pokémon`,
   inventoryTitle: 'Inventory',
   showsTitle: 'Shows',
+  howToBuyTitle: 'How to Buy',
   notFoundTitle: 'Not found',
 };
 

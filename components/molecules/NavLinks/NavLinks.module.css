@@ -16,6 +16,10 @@
   text-decoration: none;
 }
 
+.bright {
+  flex-wrap: nowrap;
+}
+
 .bright .link {
   color: var(--color-text);
 }

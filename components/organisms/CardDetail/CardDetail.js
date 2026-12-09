@@ -55,6 +55,9 @@ export default function CardDetail({ item, related, nextShow }) {
             <Button href={mailto} variant="secondary" block>
               {cta.emailAboutCard}
             </Button>
+            <Button href="/how-to-buy" variant="ghost" block>
+              {cta.howBuyingWorks}
+            </Button>
           </div>
 
           {nextShow && (

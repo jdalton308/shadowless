@@ -8,6 +8,7 @@ import styles from './NavLinks.module.css';
 const ITEMS = [
   { href: '/inventory', label: nav.inventory },
   { href: '/shows', label: nav.shows },
+  { href: '/how-to-buy', label: nav.howToBuy },
 ];
 
 export default function NavLinks({ label = nav.mainLabel, showInstagram = true, tone = 'bright' }) {
